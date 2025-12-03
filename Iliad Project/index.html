@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Iliad - Interactive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>The Iliad</h1>
+        <p>Epic Poem by Homer</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#summary">Summary</a></li>
+            <li><a href="#author">Author</a></li>
+            <li><a href="#characters">Characters</a></li>
+            <li><a href="#themes">Themes</a></li>
+            <li><a href="#map">Map</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Summary -->
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>The Iliad is an ancient Greek epic poem attributed to Homer. It tells the story of the Trojan War, focusing on the hero Achilles and his conflict with King Agamemnon. Themes of honor, wrath, and fate are central to the narrative.</p>
+        </section>
+
+        <!-- Author Section -->
+        <section id="author">
+            <h2>About the Author: Homer</h2>
+            <img src="images/homer.jpg" width="300" alt="Homer">
+            <p>Homer is the legendary ancient Greek poet credited with composing the <em>Iliad</em> and the <em>Odyssey</em>. Although details of his life remain uncertain, ancient tradition describes him as a wandering bard who recited epic poetry across the Greek world. His works shaped Western literature, exploring themes of heroism, mortality, fate, and the human condition. Homer's epics continue to influence storytelling more than 2,700 years after they were created.</p>
+
+            <button id="homer-btn">More About Homer</button>
+        </section>
+
+        <!-- Characters -->
+        <section id="characters">
+            <h2>Major Characters</h2>
+            <ul>
+                <li><a href="#" class="char-link" data-name="Achilles">Achilles</a></li>
+                <li><a href="#" class="char-link" data-name="Hector">Hector</a></li>
+                <li><a href="#" class="char-link" data-name="Agamemnon">Agamemnon</a></li>
+                <li><a href="#" class="char-link" data-name="Priam">Priam</a></li>
+                <li><a href="#" class="char-link" data-name="Helen">Helen</a></li>
+            </ul>
+        </section>
+
+        <!-- Themes -->
+        <section id="themes">
+            <h2>Themes</h2>
+            <ul>
+                <li>Honor and Glory</li>
+                <li>Fate and Free Will</li>
+                <li>Wrath and Revenge</li>
+                <li>Mortality and Heroism</li>
+            </ul>
+        </section>
+
+        <!-- Map -->
+        <section id="map">
+            <h2>Trojan War Map</h2>
+            <img src="images/trojan-war-map.jpg" alt="Map of the Trojan War" width="600">
+            <p>Key locations in the Iliad, including Troy and the Greek camp.</p>
+        </section>
+
+        <!-- Timeline -->
+        <section id="timeline">
+            <h2>Timeline of Events</h2>
+            <ul class="timeline">
+                <li data-desc="Achilles and Agamemnon clash over honor, causing tension in the Greek army.">Quarrel of Achilles and Agamemnon</li>
+                <li data-desc="Patroclus, Achilles’ close friend, fights in his place and is killed by Hector.">Death of Patroclus</li>
+                <li data-desc="Hector kills Patroclus, leading to Achilles' return to battle.">Hector kills Patroclus</li>
+                <li data-desc="Achilles returns to battle, defeats Hector, and drags his body around Troy.">Achilles kills Hector</li>
+                <li data-desc="King Priam pleads with Achilles for Hector’s body, showing compassion.">Priam Ransoms Hector</li>
+                <li data-desc="Funeral rites for Hector, marking the end of major combat events.">Funeral of Hector</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Character Popup -->
+    <div id="char-popup" class="popup">
+        <span id="close-popup">&times;</span>
+        <h3 id="char-name"></h3>
+        <img id="char-img" src="" width="200">
+        <p id="char-desc"></p>
+    </div>
+
+    <!-- Timeline Popup -->
+    <div id="timeline-popup" class="popup">
+        <span id="close-timeline-popup">&times;</span>
+        <p id="timeline-desc"></p>
+    </div>
+
+    <!-- Homer Popup -->
+    <div id="homer-popup" class="popup">
+        <span id="close-homer-popup">&times;</span>
+        <h3>Homer – The Legendary Poet</h3>
+        <img src="images/homer.jpg" width="220">
+        <p>Homer is regarded as one of the greatest poets in history. His epics helped define classical Greek identity and shaped the foundation of Western literature. While his true identity is still debated, his influence is undeniable. Many believe he was a skilled oral poet who lived between the 8th and 12th century BCE.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 The Iliad Interactive</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

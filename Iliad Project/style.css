@@ -1,0 +1,97 @@
+/* General Layout */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+header {
+    background: #8B0000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #333;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    padding: 10px;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main {
+    max-width: 800px;
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #8B0000;
+}
+
+/* Popups */
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border: 2px solid #8B0000;
+    box-shadow: 0 0 10px black;
+    padding: 20px;
+    max-width: 400px;
+    z-index: 9999;
+}
+
+.popup img {
+    display: block;
+    margin: 15px auto;
+}
+
+.popup span {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    font-size: 24px;
+    color: #8B0000;
+    cursor: pointer;
+}
+
+/* Timeline */
+.timeline {
+    list-style: none;
+    padding: 0;
+}
+
+.timeline li {
+    padding: 10px;
+    margin: 10px 0;
+    background: #ffe6e6;
+    border-left: 5px solid #8B0000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.timeline li:hover {
+    background: #ffcccc;
+}
+
+/* Author */
+#author img {
+    border: 3px solid #8B0000;
+    border-radius: 10px;
+}
